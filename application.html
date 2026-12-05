@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Учебный сайт-портфолио Егора Козлова, студента-программиста ЧЭТК.">
+  <title>Учебная заявка — Козлов Егор</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header"><div class="header-inner"><a class="brand" href="index.html">ЕГОР КОЗЛОВ · ПОРТФОЛИО</a><nav class="main-nav" aria-label="Главное меню"><ul class="main-nav-primary"><li><a href="index.html">Главная</a></li><li><a href="catalog.html">Каталог</a></li><li><a href="form-style-lab.html">Заявка</a></li><li><a href="project.html">Проект</a></li><li><a href="samost.html">Самостоятельная</a></li></ul><details class="nav-all"><summary>Все страницы</summary><ul class="nav-all-list"><li><a href="index.html">Главная</a></li><li><a href="hobby.html">Увлечения</a></li><li><a href="college.html">Колледж</a></li><li><a href="schedule.html">Расписание</a></li><li><a href="catalog.html">Каталог</a></li><li><a href="application.html" aria-current="page">Заявка</a></li><li><a href="club.html">Клуб</a></li><li><a href="form-style-lab.html">Форма CSS</a></li><li><a href="flex-lab.html">Flexbox</a></li><li><a href="grid-lab.html">Grid</a></li><li><a href="position-lab.html">Позиционирование</a></li><li><a href="responsive-lab.html">Адаптивность</a></li><li><a href="promo.html">Промо</a></li><li><a href="project.html">Проект</a></li><li><a href="samost.html">Самостоятельная</a></li></ul></details></nav></div></header>
+<main id="top">
+
+<h1>Заявка на учебный кружок</h1><p class="site-note">Это учебная форма. Используйте вымышленные данные. Заявка не сохраняется и не поступает организатору.</p>
+<form class="study-form form-grid" action="application.html" method="get">
+<div class="form-field"><label for="student">Учебное имя</label><input id="student" name="student" type="text" minlength="2" required placeholder=" "></div>
+<div class="form-field"><label for="email">Учебная почта</label><input id="email" name="email" type="email" required placeholder="student@example.com"></div>
+<div class="form-field"><label for="phone">Телефон из 11 цифр</label><input id="phone" name="phone" type="tel" pattern="[0-9]{11}" required aria-describedby="phone-help" placeholder=" "><small id="phone-help">Без пробелов и знака плюс</small></div>
+<div class="form-field"><label for="date">Желаемая дата занятия</label><input id="date" name="date" type="date" required></div>
+<fieldset><legend>Формат занятий</legend><label class="choice"><input type="radio" name="format" value="online" required> Онлайн</label><label class="choice"><input type="radio" name="format" value="offline"> Очно</label><label class="choice"><input type="radio" name="format" value="mixed"> Смешанный</label></fieldset>
+<div class="form-field"><label for="direction">Направление</label><select id="direction" name="direction" required><option value="">Выберите направление</option><option>Веб-разработка</option><option>Основы Python</option><option>Дизайн интерфейсов</option></select></div>
+<fieldset><legend>Уровень подготовки</legend><label class="choice"><input type="radio" name="level" value="beginner" required> Начальный</label><label class="choice"><input type="radio" name="level" value="middle"> Средний</label><label class="choice"><input type="radio" name="level" value="advanced"> Продвинутый</label></fieldset>
+<div class="form-field"><label for="comment">Комментарий</label><textarea id="comment" name="comment" rows="4"></textarea></div>
+<label class="choice"><input type="checkbox" name="reminders" value="yes"> Получать учебные напоминания (демо)</label>
+<div class="form-actions"><button type="submit">Отправить учебную форму</button><button type="reset" class="button-link secondary">Очистить</button><button type="button" disabled>Недоступная кнопка</button></div>
+</form>
+
+</main>
+<footer class="page-footer"><div class="footer-inner"><span>© 2026 Козлов Егор · УП.09</span><span>ЧЭТК · ИС-2к-25 · 2 курс</span></div></footer>
+</body>
+</html>

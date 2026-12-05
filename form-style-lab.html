@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Учебный сайт-портфолио Егора Козлова, студента-программиста ЧЭТК.">
+  <title>Форма и доступность — Козлов Егор</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header"><div class="header-inner"><a class="brand" href="index.html">ЕГОР КОЗЛОВ · ПОРТФОЛИО</a><nav class="main-nav" aria-label="Главное меню"><ul class="main-nav-primary"><li><a href="index.html">Главная</a></li><li><a href="catalog.html">Каталог</a></li><li><a href="form-style-lab.html" aria-current="page">Заявка</a></li><li><a href="project.html">Проект</a></li><li><a href="samost.html">Самостоятельная</a></li></ul><details class="nav-all"><summary>Все страницы</summary><ul class="nav-all-list"><li><a href="index.html">Главная</a></li><li><a href="hobby.html">Увлечения</a></li><li><a href="college.html">Колледж</a></li><li><a href="schedule.html">Расписание</a></li><li><a href="catalog.html">Каталог</a></li><li><a href="application.html">Заявка</a></li><li><a href="club.html">Клуб</a></li><li><a href="form-style-lab.html" aria-current="page">Форма CSS</a></li><li><a href="flex-lab.html">Flexbox</a></li><li><a href="grid-lab.html">Grid</a></li><li><a href="position-lab.html">Позиционирование</a></li><li><a href="responsive-lab.html">Адаптивность</a></li><li><a href="promo.html">Промо</a></li><li><a href="project.html">Проект</a></li><li><a href="samost.html">Самостоятельная</a></li></ul></details></nav></div></header>
+<main id="top">
+
+<h1>Лаборатория оформления формы</h1><p class="lead">Проверка состояний полей, видимых подписей, клавиатурного фокуса и встроенной проверки браузера.</p>
+<form class="study-form form-grid two-col" action="form-style-lab.html" method="get">
+<div class="form-field"><label for="name">Имя</label><input id="name" name="name" type="text" required minlength="2" placeholder=" "></div>
+<div class="form-field"><label for="mail">Электронная почта</label><input id="mail" name="mail" type="email" required placeholder=" "></div>
+<div class="form-field"><label for="start">Дата начала</label><input id="start" name="start" type="date"></div>
+<div class="form-field"><label for="topic">Тема</label><select id="topic" name="topic"><option>HTML</option><option>CSS</option><option>JavaScript</option></select></div>
+<fieldset><legend>Уровень</legend><label class="choice"><input type="radio" name="level" value="1" required> Начальный</label><label class="choice"><input type="radio" name="level" value="2"> Средний</label><label class="choice"><input type="radio" name="level" value="3"> Продвинутый</label></fieldset>
+<div class="form-field"><label for="notes">Комментарий</label><textarea id="notes" name="notes" rows="4"></textarea></div>
+<label class="choice"><input type="checkbox" name="agree" required> Подтверждаю учебный характер формы</label>
+<div class="form-actions"><button type="submit">Проверить отправку</button><button type="button" disabled>Отключённая кнопка</button></div>
+</form>
+
+</main>
+<footer class="page-footer"><div class="footer-inner"><span>© 2026 Козлов Егор · УП.09</span><span>ЧЭТК · ИС-2к-25 · 2 курс</span></div></footer>
+</body>
+</html>
